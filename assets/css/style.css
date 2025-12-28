@@ -1,0 +1,32 @@
+/* Example custom style */
+
+
+
+.hero-section {
+  background: rgba(0,0,0,0.5); /* semi-transparent black */
+  padding: 100px 0;
+  color: #fff;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  color: black;
+  font-weight: bold;
+}
+#scope{
+  background-image: url('../images/abstract-wallpaper-desktop-background-for-desktop-wallpaper_orig.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  h1,p{
+    color: white;
+    font-weight: bolder;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+    
+  }
+  a{
+    font-weight: bolder;
+  }
+}
